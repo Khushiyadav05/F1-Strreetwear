@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login - F1 Streetwear</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="auth-page">
+
+  <button class="icon-btn" id="darkModeToggle" aria-label="Toggle Dark Mode" style="position: absolute; top: 20px; right: 20px; z-index: 100; color: white;">
+    <i class="fas fa-moon"></i>
+  </button>
+
+  <form class="auth-form" onsubmit="event.preventDefault(); showToast('Successfully Logged In!'); setTimeout(() => window.location.href='index.html', 1500)">
+    <a href="index.html" class="logo" style="justify-content: center; margin-bottom: 1rem; color: white;">
+      <i class="fas fa-flag-checkered" style="color: var(--primary-color);"></i> <span>F1 Streetwear</span>
+    </a>
+    <h2>Welcome Back Paddock Club</h2>
+    <p>Log in to access your exclusive gear</p>
+    
+    <div class="form-group">
+      <label for="email">Email Address</label>
+      <input type="email" id="email" required placeholder="racer@f1street.com">
+    </div>
+    
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input type="password" id="password" required placeholder="••••••••">
+    </div>
+    
+    <button type="submit" class="btn-primary">
+      <i class="fas fa-sign-in-alt"></i> Login
+    </button>
+    
+    <div class="auth-links">
+      Don't have an account? <a href="signup.html">Create Account</a><br><br>
+      <a href="forgot.html" style="font-weight: 400;">Forgot Password?</a>
+    </div>
+  </form>
+
+  <script src="js/ui.js"></script>
+</body>
+</html>

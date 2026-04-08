@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shop - F1 Streetwear</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  
+  <header>
+    <a href="index.html" class="logo">
+      <i class="fas fa-flag-checkered"></i> <span>F1 Streetwear</span>
+    </a>
+    
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+      <i class="fas fa-bars"></i>
+    </button>
+    
+    <nav id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="category.html" class="active">Shop All</a>
+      <a href="category5.html">Limited Edition</a>
+      <a href="category4.html">Accessories</a>
+    </nav>
+    
+    <div class="nav-actions">
+      <button class="icon-btn" id="darkModeToggle" aria-label="Toggle Dark Mode">
+        <i class="fas fa-moon"></i>
+      </button>
+      <a href="login.html" class="icon-btn" aria-label="User Profile">
+        <i class="fas fa-user-circle"></i>
+      </a>
+      <a href="cart.html" class="icon-btn" aria-label="Shopping Cart">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-badge" id="cartBadge" style="display: none;">0</span>
+      </a>
+    </div>
+  </header>
+
+  <div class="category-products" style="padding-top: 8rem;">
+    <div class="section-header">
+      <h3>All Gear</h3>
+      <p>Find your next staple piece</p>
+    </div>
+    
+    <div class="product-search">
+      <i class="fas fa-search"></i>
+      <input type="text" id="searchInput" placeholder="Search by name, brand or keyword...">
+    </div>
+    
+    <div class="product-grid" id="productGrid">
+      
+      <!-- Product 1 -->
+      <div class="product-card" data-name="Paddock Core Tee">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1000&auto=format&fit=crop" alt="Paddock Core Tee">
+          <div class="product-badges">
+            <span class="badge new">New</span>
+          </div>
+          <div class="product-actions">
+            <button class="action-btn" onclick="addToCart('Paddock Core Tee')" aria-label="Add to cart"><i class="fas fa-cart-plus"></i></button>
+            <button class="action-btn" onclick="openQuickView('Paddock Core Tee', '$45.00', 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1000&auto=format&fit=crop')" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-brand">F1 Essentials</span>
+          <h4>Paddock Core Tee</h4>
+          <div class="product-price">$45.00</div>
+        </div>
+      </div>
+      
+      <!-- Product 2 -->
+      <div class="product-card" data-name="Aero Windbreaker Jacket">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=1000&auto=format&fit=crop" alt="Aero Windbreaker Jacket">
+          <div class="product-badges">
+            <span class="badge sale">-20%</span>
+          </div>
+          <div class="product-actions">
+            <button class="action-btn" onclick="addToCart('Aero Windbreaker Jacket')" aria-label="Add to cart"><i class="fas fa-cart-plus"></i></button>
+            <button class="action-btn" onclick="openQuickView('Aero Windbreaker Jacket', '$119.00', 'https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=1000&auto=format&fit=crop')" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-brand">Apex Racing</span>
+          <h4>Aero Windbreaker Jacket</h4>
+          <div class="product-price"><del>$149.00</del> $119.00</div>
+        </div>
+      </div>
+      
+      <!-- Product 3 -->
+      <div class="product-card" data-name="Apex Racing Cap">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?q=80&w=1000&auto=format&fit=crop" alt="Apex Racing Cap">
+          <div class="product-actions">
+            <button class="action-btn" onclick="addToCart('Apex Racing Cap')" aria-label="Add to cart"><i class="fas fa-cart-plus"></i></button>
+            <button class="action-btn" onclick="openQuickView('Apex Racing Cap', '$35.00', 'https://images.unsplash.com/photo-1588850561407-ed78c282e89b?q=80&w=1000&auto=format&fit=crop')" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-brand">Apex Racing</span>
+          <h4>Apex Racing Cap</h4>
+          <div class="product-price">$35.00</div>
+        </div>
+      </div>
+
+       <!-- Product 4 -->
+      <div class="product-card" data-name="Monza Circuit Hoodie">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=1000&auto=format&fit=crop" alt="Monza Circuit Hoodie">
+          <div class="product-actions">
+            <button class="action-btn" onclick="addToCart('Monza Circuit Hoodie')" aria-label="Add to cart"><i class="fas fa-cart-plus"></i></button>
+            <button class="action-btn" onclick="openQuickView('Monza Circuit Hoodie', '$85.00', 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=1000&auto=format&fit=crop')" aria-label="Quick view"><i class="fas fa-eye"></i></button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-brand">Circuit Series</span>
+          <h4>Monza Circuit Hoodie</h4>
+          <div class="product-price">$85.00</div>
+        </div>
+      </div>
+      
+    </div>
+    
+    <div id="noResults" style="display: none; text-align: center; margin-top: 3rem; color: var(--text-muted);">
+      <i class="fas fa-search-minus" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+      <p>No products found matching your search.</p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-bottom">
+      &copy; 2026 F1 Streetwear. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/ui.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
